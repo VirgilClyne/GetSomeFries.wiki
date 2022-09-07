@@ -34,12 +34,12 @@
 ## 安装链接
 ### 正式版
   * Loon:
-    * [Disney_Plus.plugin](./plugins/Disney_Plus.plugin?raw=true "🍟 Disney Plus")
+    * [Disney_Plus.plugin](../blob/main/plugins/Disney%2B.plugin?raw=true "🍟 Disney+")
   * Quantumult X:
-    * [Disney_Plus.qxrewrite](./qxrewrite/Disney_Plus.qxrewrite?raw=true "🍟 Disney Plus")
+    * [Disney_Plus.snippet](../blob/main/snippet/Disney%2B.snippet?raw=true "🍟 Disney+")
   * Surge:
-    * [Disney_Plus.sgmodule](./sgmodule/Disney_Plus.sgmodule?raw=true "🍟 Disney Plus")
+    * [Disney_Plus.sgmodule](../blob/main/sgmodule/Disney%2B.sgmodule?raw=true "🍟 Disney+")
 ### 🧪测试版
   * Surge:
-    * [Disney_Plus.beta.sgmodule](./sgmodule/Disney_Plus.beta.sgmodule?raw=true "🍟 Disney Plus")
+    * [Disney_Plus.beta.sgmodule](../blob/main/sgmodule/Disney%2B.beta.sgmodule?raw=true "🍟 Disney+")
       * 此测试模块强制指定为新加坡区
