@@ -55,8 +55,8 @@
 ## 安装链接
 ### 🧪试验版，随时可能修改/删除
   * Loon:
-    * [Netflix.beta.plugin](./plugins/Netflix.beta.plugin?raw=true "🍟 Netflix")
+    * [Netflix.beta.plugin](../blob/main/plugins/Netflix.beta.plugin?raw=true "🍟 Netflix")
   * Quantumult X:
-    * [Netflix.beta.qxrewrite](./qxrewrite/Netflix.beta.qxrewrite?raw=true "🍟 Netflix")
+    * [Netflix.beta.snippet](../blob/main/snippet/Netflix.beta.snippet?raw=true "🍟 Netflix")
   * Surge:
-    * [Netflix.beta.sgmodule](./sgmodule/Netflix.beta.sgmodule?raw=true "🍟 Netflix")
+    * [Netflix.beta.sgmodule](../blob/main/sgmodule/Netflix.beta.sgmodule?raw=true "🍟 Netflix")
