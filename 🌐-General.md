@@ -1,18 +1,3 @@
-# General
-  * 通用设置增强插件/模块
-  * 有问题请至 [Issue 页面](https://github.com/VirgilClyne/VirgilClyne/issues)反馈
-  * 如需及时了解更新说明，请订阅 Telegram 频道:[🍟 整点薯条](https://t.me/GetSomeFriesChannel)
-  * Telegram 讨论组:[🍟 整点薯条 - 群组](https://t.me/GetSomeFries)
-
----
-
-- [General](#general)
-  - [简介](#简介)
-  - [关于通用设置增强模块功能](#关于通用设置增强模块功能)
-  - [注意事项](#注意事项)
-  - [安装链接](#安装链接)
-
----
 ## 简介
   * 优化通用设置，解决一些常见代理与app或设备冲突的问题
 
