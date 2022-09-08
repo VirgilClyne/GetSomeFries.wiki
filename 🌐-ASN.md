@@ -19,6 +19,19 @@
   ```
 
 ## 安装链接
+  * Loon:
+    * 中国大陆 ASN
+      * [ASN.China.list](../blob/main/ruleset/ASN.China.list?raw=true "🌐 ASN for Mainland China")
+        * 在配置文件中`[Remote Rule]`段落引用此规则组，并设置策略为`直连`。
+        * ```
+          https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list, policy=DIRECT, tag=🌐 ASN for Mainland China, enabled=true
+          ```
+    * Telegram ASN
+      * [ASN.Telegram.list](../blob/main/ruleset/ASN.Telegram.list?raw=true "🌐 ASN for Telegram Messenger Inc")
+        * 在配置文件中`[Remote Rule]`段落引用此规则组，并设置策略`policy=你要是用的代理组名称`。
+        * ```
+          https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.Telegram.list, policy=PROXY, tag=🌐 ASN for Telegram Messenger Inc, enabled=true
+          ```
   * Surge:
     * 中国大陆 ASN
       * [~~ASN.China.sgmodule~~](../blob/main/sgmodule/ASN.China.sgmodule?raw=true "🌐 ASN for Mainland China")
