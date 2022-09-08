@@ -63,7 +63,8 @@
 
 
 ## iOS平台全部设置项列表
-```
+``` json
+{
       "nqUserEnabledOnBuild": "9.42.0",
       "shrinkOrHideTabLabelsEnabledOnBuild": "11.26.0",
       "shouldExplicitlySetExternalPlayback": true,
@@ -1369,4 +1370,5 @@
       "downloadEventsIncludeGroupNameEnabledOnBuild": "13.5.0",
       "enableFilteredDefaultTrackOrderList": true,
       "enableFTLProbe": true
+}
 ```
