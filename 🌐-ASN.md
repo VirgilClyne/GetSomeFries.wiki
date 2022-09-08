@@ -36,7 +36,8 @@
 ## 安装链接
   * Surge:
     * 中国大陆 ASN
-      * [ASN.China.sgmodule](../blob/main/sgmodule/ASN.China.sgmodule?raw=true "🌐 ASN for Mainland China")
+      * [~~ASN.China.sgmodule~~](../blob/main/sgmodule/ASN.China.sgmodule?raw=true "🌐 ASN for Mainland China")
+        * 因模块优先级始终高于配置文件，此模块无法实现策略置底的筛选分流效果，故不推荐使用此模块达成效果
       * [ASN.China.list](../blob/main/ruleset/ASN.China.list?raw=true "🌐 ASN for Mainland China")
         * 在配置文件中代替`GEOIP,CN,DIRECT`，引用此规则组，并设置策略为`直连`。
         * ```
