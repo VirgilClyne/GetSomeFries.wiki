@@ -1,20 +1,5 @@
-# ASN
-  * ASN 分流插件/模块
-  * 有问题请至 [Issue 页面](https://github.com/VirgilClyne/VirgilClyne/issues) 反馈
-  * 如需及时了解更新说明，请订阅 Telegram 频道:[🍟 整点薯条](https://t.me/GetSomeFriesChannel)
-  * Telegram 讨论组:[🍟 整点薯条 - 群组](https://t.me/GetSomeFries)
-
----
-
-- [ASN](#asn)
-  - [简介](#简介)
-  - [关于 ASN 分流](#关于-asn-分流)
-  - [为什么使用 ASN 分流](#为什么使用-asn-分流)
-  - [安装链接](#安装链接)
-
----
 ## 简介
-  * 优化 ASN 设置
+  * 按 ASN 分流特定流量的列表/插件/模块
 
 ## 关于 ASN 分流
   * 匹配中国大陆ASN的域名与IP全部直连
