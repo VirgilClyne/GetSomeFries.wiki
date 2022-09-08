@@ -53,7 +53,8 @@
       ```
 
 ## 安装链接
-### 🧪试验版，随时可能修改/删除
+### 🧪试验版
+  * 随时可能修改/删除
   * Loon:
     * [Netflix.beta.plugin](../blob/main/plugins/Netflix.beta.plugin?raw=true "🍟 Netflix")
   * Quantumult X:
