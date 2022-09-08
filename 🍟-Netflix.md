@@ -62,7 +62,7 @@
     * [Netflix.beta.sgmodule](../blob/main/sgmodule/Netflix.beta.sgmodule?raw=true "🍟 Netflix")
 
 
-## 
+## iOS平台全部设置项列表
 ```
       "nqUserEnabledOnBuild": "9.42.0",
       "shrinkOrHideTabLabelsEnabledOnBuild": "11.26.0",
