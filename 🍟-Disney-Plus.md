@@ -34,7 +34,7 @@
 ## 安装链接
 ### 正式版
   * Loon:
-    * [Disney+.plugin](../blob/main/plugins/Disney%2B.plugin?raw=true "🍟 Disney+")
+    * [Disney+.plugin](../blob/main/plugin/Disney%2B.plugin?raw=true "🍟 Disney+")
   * Quantumult X:
     * [Disney+.snippet](../blob/main/snippet/Disney%2B.snippet?raw=true "🍟 Disney+")
   * Surge:
