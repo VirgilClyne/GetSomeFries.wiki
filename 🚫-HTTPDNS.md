@@ -23,7 +23,28 @@ https://www.aliyun.com/product/httpdns
 3. 用户连接失败率下降
   * 通过算法降低以往失败率过高的服务器排序，通过时间近期访问过的数据提高服务器排序，通过历史访问成功记录提高服务器排序。如果ip(a)访问错误，在下一次返回ip(b)或者ip(c) 排序后的记录。（LocalDNS很可能在一个ttl时间内（或多个ttl）都是返回记录)。
 ## 为什么阻止 HTTPDNS 请求/流量
-
+1. 绕过系统/路由器/VPN/本地 DNS
+[HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
+```
+域名防劫持
+解析请求基于HTTP(S)协议直接发送至HTTPDNS服务器，绕过运营商Local DNS，避免域名劫持问题
+```
+[移动解析HttpDNS_移动互联网域名解析_域名防劫持-腾讯云](https://www.dnspod.cn/httpdns)：
+```
+安全防劫持
+域名解析请求直接发送至 HTTPDNS 服务器，绕过运营商 Local DNS，支持 AES/DES/HTTPS 加密方式，查询过程更安全。
+```
+2. 暴露源IP
+[HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
+```
+调度精准
+基于真实客户端IP，精准判断客户端所在区域，实现精准调度
+```
+[移动解析HttpDNS_移动互联网域名解析_域名防劫持-腾讯云](https://www.dnspod.cn/httpdns)：
+```
+智能化调度
+直接获取到用户 IP，利用自有专利技术生成的 IP 地址库以及测速系统，确保请求访问到最优、最快的节点。
+```
 
 ## 安装链接
   * Loon:
