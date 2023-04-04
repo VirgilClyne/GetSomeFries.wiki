@@ -54,6 +54,8 @@ https://www.aliyun.com/product/httpdns
 
 ## 安装链接
   * Loon:
+    * 模块(兼容)
+      * [HTTPDNS.Block.sgmodule](../raw/main/sgmodule/HTTPDNS.Block.sgmodule "🍟 Fries: 🚫 Block HTTPDNS")
   * Surge:
     * 模块
       * [HTTPDNS.Block.sgmodule](../raw/main/sgmodule/HTTPDNS.Block.sgmodule "🍟 Fries: 🚫 Block HTTPDNS")
