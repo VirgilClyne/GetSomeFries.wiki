@@ -2,15 +2,15 @@
   * 阻止常见的 HTTPDNS 服务器列表/插件/模块
 
 ## 关于 HTTPDNS
-[移动解析HttpDNS_移动互联网域名解析_域名防劫持-腾讯云](https://www.dnspod.cn/httpdns)：
+  * [移动解析HttpDNS_移动互联网域名解析_域名防劫持-腾讯云](https://www.dnspod.cn/httpdns)：
 ```
 HttpDNS是使用HTTP协议向DNS服务器的80端口进行请求，代替传统的DNS协议向DNS服务器的53端口进行请求。也就是使用Http协议去进行dns解析请求，将服务器返回的解析结果（域名对应的服务器IP），直接向该IP发起对应的API服务请求，代替使用域名。
 ```
-[移动解析HttpDNS | 微信开放文档](https://developers.weixin.qq.com/miniprogram/dev/framework/ability/HTTPDNS.html)：
+  * [移动解析HttpDNS | 微信开放文档](https://developers.weixin.qq.com/miniprogram/dev/framework/ability/HTTPDNS.html)：
 ```
  该服务基于Http协议向服务商的DNS服务器发送域名解析请求，替代了基于DNS协议向运营商Local DNS发起解析请求的传统方式，可以避免Local DNS造成的域名劫持和跨网访问问题，解决移动互联网服务中域名解析异常带来的困扰。
 ```
-[HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
+  * [HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
 ```
 HTTPDNS是面向多端应用（移动端APP，PC客户端应用）的域名解析服务，解析请求基于HTTP(S)协议，有效解决了传统域名解析容易被劫持、解析不准确、更新不及时、服务不稳定等问题。
 使用HTTP(S)协议绕过运营商的Local DNS，避免域名劫持，也更准确地判断客户端地区和运营商，得到更精准的解析结果。
@@ -25,24 +25,24 @@ https://www.aliyun.com/product/httpdns
 ## 为什么阻止 HTTPDNS 请求/流量
 
   1. 绕过系统/路由器/VPN/本地 DNS
-[HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
+  * [HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
 ```
 域名防劫持
 解析请求基于HTTP(S)协议直接发送至HTTPDNS服务器，绕过运营商Local DNS，避免域名劫持问题
 ```
-[移动解析HttpDNS_移动互联网域名解析_域名防劫持-腾讯云](https://www.dnspod.cn/httpdns)：
+  * [移动解析HttpDNS_移动互联网域名解析_域名防劫持-腾讯云](https://www.dnspod.cn/httpdns)：
 ```
 安全防劫持
 域名解析请求直接发送至 HTTPDNS 服务器，绕过运营商 Local DNS，支持 AES/DES/HTTPS 加密方式，查询过程更安全。
 ```
 
   2. 暴露源IP
-[HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
+  * [HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
 ```
 调度精准
 基于真实客户端IP，精准判断客户端所在区域，实现精准调度
 ```
-[移动解析HttpDNS_移动互联网域名解析_域名防劫持-腾讯云](https://www.dnspod.cn/httpdns)：
+  * [移动解析HttpDNS_移动互联网域名解析_域名防劫持-腾讯云](https://www.dnspod.cn/httpdns)：
 ```
 智能化调度
 直接获取到用户 IP，利用自有专利技术生成的 IP 地址库以及测速系统，确保请求访问到最优、最快的节点。
