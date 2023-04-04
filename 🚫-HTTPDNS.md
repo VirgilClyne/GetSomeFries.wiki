@@ -54,27 +54,10 @@ https://www.aliyun.com/product/httpdns
 
 ## 安装链接
   * Loon:
-    * 中国大陆 ASN
-      * [ASN.China.list](../blob/auto-update/ruleset/ASN.China.list?raw=true "🌐ASN for Mainland China")
-        * 在配置文件中`[Remote Rule]`段落引用此规则组，并将策略`DIRECT`替换为`你要是用的代理组名称`(一般保持直连`DIRECT`即可)。
-          * ```
-            https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/auto-update/ruleset/ASN.China.list, policy=DIRECT, tag=🌐ASN for Mainland China, enabled=true
-            ```
   * Surge:
-    * 中国大陆 ASN
-      * [~~ASN.China.sgmodule~~](../blob/main/sgmodule/ASN.China.sgmodule?raw=true "🌐ASN for Mainland China")
-        * 因模块优先级始终高于配置文件，此模块无法实现策略置底的筛选分流效果，故不推荐使用此模块达成效果
-      * [ASN.China.list](../blob/auto-update/ruleset/ASN.China.list?raw=true "🌐ASN for Mainland China")
-        * 在配置文件中`[Rule]`段落引用此规则组，代替`GEOIP,CN,DIRECT`，并将策略`DIRECT`替换为`你要是用的代理组名称`(一般保持直连`DIRECT`即可)。
-          * ```
-            RULE-SET,https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/auto-update/ruleset/ASN.China.list,DIRECT
-            ```
-    * Telegram ASN
-      * [ASN.Telegram.list](../blob/main/ruleset/ASN.Telegram.list?raw=true "🌐ASN for Telegram Messenger Inc")
-        * 在配置文件中`[Rule]`段落引用此规则组，并将策略`PROXY`替换为`你要是用的代理组名称`。
-          * ```
-            RULE-SET,https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.Telegram.list,PROXY
-            ```
+    * 模块
+      * [HTTPDNS.Block.sgmodule](../raw/main/sgmodule/HTTPDNS.Block.sgmodule "🍟 Fries: 🚫 Block HTTPDNS")
+  * Quantumult X:
+    * 暂无
   * Stash:
-    * 中国大陆 ASN
-      * [ASN.China.stoverride](../blob/auto-update/stoverride/ASN.China.stoverride?raw=true "🌐ASN for Mainland China")
+    * 暂无
