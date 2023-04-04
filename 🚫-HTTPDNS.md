@@ -15,7 +15,8 @@
 >HTTPDNS是面向多端应用（移动端APP，PC客户端应用）的域名解析服务，解析请求基于HTTP(S)协议，
 >有效解决了传统域名解析容易被劫持、解析不准确、更新不及时、服务不稳定等问题。
 >使用HTTP(S)协议绕过运营商的Local DNS，避免域名劫持，也更准确地判断客户端地区和运营商，得到更精准的解析结果。
->https://www.aliyun.com/product/httpdns
+
+https://www.aliyun.com/product/httpdns
 
 1. LocalDNS劫持
   * 由于HttpDNS是通过 IP直接请求http获取服务器A记录地址，不存在向本地运营商询问Domain解析过程，所以从根本避免了劫持问题。
