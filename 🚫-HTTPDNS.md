@@ -9,10 +9,11 @@
       * 由于是IP直接访问省掉了一次Domain解析过程，（即使系统有缓存速度也会稍快一些“毫秒级”）通过智能算法排序后找到最快节点进行访问。
     3. 用户连接失败率下降
       * 通过算法降低以往失败率过高的服务器排序，通过时间近期访问过的数据提高服务器排序，通过历史访问成功记录提高服务器排序。如果ip(a)访问错误，在下一次返回ip(b)或者ip(c) 排序后的记录。（LocalDNS很可能在一个ttl时间内（或多个ttl）都是返回记录)。
+[移动解析HttpDNS | 微信开放文档](https://developers.weixin.qq.com/miniprogram/dev/framework/ability/HTTPDNS.html)：
 ```
  该服务基于Http协议向服务商的DNS服务器发送域名解析请求，替代了基于DNS协议向运营商Local DNS发起解析请求的传统方式，可以避免Local DNS造成的域名劫持和跨网访问问题，解决移动互联网服务中域名解析异常带来的困扰。
-https://developers.weixin.qq.com/miniprogram/dev/framework/ability/HTTPDNS.html
 ```
+[HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
 ```
 HTTPDNS是面向多端应用（移动端APP，PC客户端应用）的域名解析服务，解析请求基于HTTP(S)协议，有效解决了传统域名解析容易被劫持、解析不准确、更新不及时、服务不稳定等问题。
 使用HTTP(S)协议绕过运营商的Local DNS，避免域名劫持，也更准确地判断客户端地区和运营商，得到更精准的解析结果。
