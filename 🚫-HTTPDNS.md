@@ -23,6 +23,7 @@ https://www.aliyun.com/product/httpdns
 3. 用户连接失败率下降
   * 通过算法降低以往失败率过高的服务器排序，通过时间近期访问过的数据提高服务器排序，通过历史访问成功记录提高服务器排序。如果ip(a)访问错误，在下一次返回ip(b)或者ip(c) 排序后的记录。（LocalDNS很可能在一个ttl时间内（或多个ttl）都是返回记录)。
 ## 为什么阻止 HTTPDNS 请求/流量
+
 1. 绕过系统/路由器/VPN/本地 DNS
 [HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
 ```
@@ -34,6 +35,7 @@ https://www.aliyun.com/product/httpdns
 安全防劫持
 域名解析请求直接发送至 HTTPDNS 服务器，绕过运营商 Local DNS，支持 AES/DES/HTTPS 加密方式，查询过程更安全。
 ```
+
 2. 暴露源IP
 [HTTPDNS_域名解析_域名防劫持_开发与运维-阿里云](https://www.aliyun.com/product/httpdns)：
 ```
