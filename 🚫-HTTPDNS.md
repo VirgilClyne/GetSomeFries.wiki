@@ -63,4 +63,5 @@
   * Quantumult X:
     * 暂无
   * Stash:
-    * 暂无
+    * 覆写
+      * [HTTPDNS.Block.stoverride](../raw/main/stoverride/HTTPDNS.Block.stoverride "🍟 Fries: 🚫 Block HTTPDNS")
