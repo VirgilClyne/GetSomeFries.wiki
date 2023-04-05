@@ -79,4 +79,4 @@ HTTPDNS是面向多端应用（移动端APP，PC客户端应用）的域名解�
       * [HTTPDNS.Block.stoverride](../raw/main/stoverride/HTTPDNS.Block.stoverride "🍟 Fries: 🚫 Block HTTPDNS")
     * 外部规则
       * ⚠️注意：因格式限制，仅部分HttpDNS在此列表中，无法完全代替`覆写`
-      * [HTTPDNS.Block.stoverride](../raw/main/stoverride/HTTPDNS.Block.stoverride "🍟 Fries: 🚫 Block HTTPDNS")
+      * [HTTPDNS.Block.yaml](../raw/main/ruleset/HTTPDNS.Block.yaml "🍟 Fries: 🚫 Block HTTPDNS")
