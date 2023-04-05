@@ -49,9 +49,6 @@
     * IBM
       * https://dns.quad9.net/dns-query 182ms
       * https://dns9.quad9.net/dns-query 203ms
-    * iQDNS
-      * https://worldwide.passcloud.xyz/dns-query (全球随机) 255ms
-      * https://a.passcloud.xyz/dns-query (Anycast 默认地址) 56ms
     * AdGuard
       * https://dns.adguard.com/dns-query 202ms
       * https://dns-family.adguard.com/dns-query 230ms
