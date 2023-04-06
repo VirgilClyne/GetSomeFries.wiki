@@ -1,5 +1,7 @@
 ## 简介
-  * 拥有公共 DNS 的企业/组织，按其所属域名进行 DNS 分流
+  * 域名按所属企业/组织公共 DNS 进行分流解析
+  * 路由器地址使用系统 DNS 进行解析
+  * 特殊地址使用规范 DNS 进行解析
 
 ## 关于 DNS 分流
   * 解决使用全局 DNS 时，使用响应快的解析结果，而非响应准确的解析结果
@@ -27,11 +29,11 @@
   * Loon:
     * `DNS over HTTPS`需要 [2.1.13 (331)](https://t.me/LoonNews/535) 及以上版本
     * `host map支持dns server配置为doh服务器`需要 [2.1.13 (331)](https://t.me/LoonNews/535) 及以上版本
-    * `插件`链接: [DNS.plugin](../blob/main/plugin/DNS.plugin?raw=true "🌐 DNS for Router and Companys")
+    * `插件`链接: [DNS.plugin](../blob/main/plugin/DNS.plugin?raw=true "🍟 Fries: 🌐 DNS enhanced")
   * Quantumult X:
     * `特定域名使用特定DNS`需要 1.0.29 (671) 及以上版本
     * `DNS over HTTP/3`需要 1.0.30 (703) 及以上版本
-    * `引用资源-重写`链接: [DNS.snippet](../blob/main/snippet/DNS.snippet?raw=true "🌐 DNS for Router and Companys")
+    * `引用资源-重写`链接: [DNS.snippet](../blob/main/snippet/DNS.snippet?raw=true "🍟 Fries: 🌐 DNS enhanced")
       * Quantumult X 不支持直接引用片段中包含 Host 和 DNS 内容，需要手动复制粘贴此内容至配置文件 [dns] 段落
   * Surge:
     * iOS版
@@ -40,7 +42,7 @@
     * macOS版
       * `DNS over QUIC`需要 4.8.0-1764 及以上版本
       * `DNS over HTTP/3`需要 4.8.0-1766 及以上版本
-    * `模块`链接: [DNS.sgmodule](../blob/main/sgmodule/DNS.sgmodule?raw=true "🌐 DNS for Router and Companys")
+    * `模块`链接: [DNS.sgmodule](../blob/main/sgmodule/DNS.sgmodule?raw=true "🍟 Fries: 🌐 DNS enhanced")
   * Stash:
     * `覆写`链接: 暂无
 
