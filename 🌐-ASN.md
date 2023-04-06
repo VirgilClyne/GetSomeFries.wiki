@@ -20,32 +20,37 @@
 ## 安装链接
   * Loon:
     * 中国大陆 ASN
-      * `订阅规则`: [ASN.China.list (手动维护版)](../raw/main/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")
+      * `订阅规则`链接: [ASN.China.list (手动维护版)](../raw/main/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")
         * 在配置文件中`[Remote Rule]`段落引用此规则组，并将策略`DIRECT`替换为`你要是用的代理组名称`(一般保持直连`DIRECT`即可)。
           * ```
             https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list, policy=DIRECT, tag="🍟 Fries: 🌐 ASN China", enabled=true
             ```
-      * `订阅规则`: [ASN.China.list (自动更新版)](../raw/auto-update/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")
+      * `订阅规则`链接: [ASN.China.list (自动更新版)](../raw/auto-update/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")
         * 在配置文件中`[Remote Rule]`段落引用此规则组，并将策略`DIRECT`替换为`你要是用的代理组名称`(一般保持直连`DIRECT`即可)。
           * ```
             https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/auto-update/ruleset/ASN.China.list, policy=DIRECT, tag="🍟 Fries: 🌐 ASN China", enabled=true
             ```
     * Telegram ASN
-      * `订阅规则`: [ASN.Telegram.list](../blob/main/ruleset/ASN.Telegram.list?raw=true "🍟 Fries: 🌐 ASN Telegram")
+      * `订阅规则`链接: [ASN.Telegram.list](../blob/main/ruleset/ASN.Telegram.list?raw=true "🍟 Fries: 🌐 ASN Telegram")
         * 在配置文件中`[Remote Rule]`段落引用此规则组，并将策略`PROXY`替换为`你要是用的代理组名称`。
           * ```
             https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.Telegram.list, policy=PROXY, tag="🍟 Fries: 🌐 ASN Telegram", enabled=true
             ```
+
+  * Quantumult X:
+    * `引用资源-重写`链接: 暂无
+    * `引用资源-分流`链接: 暂无
+
   * Surge:
     * 中国大陆 ASN
       * `模块`链接: [~~ASN.China.sgmodule (手动维护版)~~](../raw/main/sgmodule/ASN.China.sgmodule "🍟 Fries: 🌐 ASN China")
         * 因模块优先级始终高于配置文件，此模块无法实现策略置底的筛选分流效果，故不推荐使用此模块达成效果
-      * `外部规则集`: [ASN.China.list (手动维护版)](../raw/main/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")
+      * `外部规则集`链接: [ASN.China.list (手动维护版)](../raw/main/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")
         * 在配置文件中`[Rule]`段落引用此规则组，代替`GEOIP,CN,DIRECT`，并将策略`DIRECT`替换为`你要是用的代理组名称`(一般保持直连`DIRECT`即可)。
           * ```
             RULE-SET,https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list,DIRECT
             ```
-      * `外部规则集`: [ASN.China.list (自动更新版)](../raw/auto-update/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")
+      * `外部规则集`链接: [ASN.China.list (自动更新版)](../raw/auto-update/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")
         * 在配置文件中`[Rule]`段落引用此规则组，代替`GEOIP,CN,DIRECT`，并将策略`DIRECT`替换为`你要是用的代理组名称`(一般保持直连`DIRECT`即可)。
           * ```
             RULE-SET,https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/auto-update/ruleset/ASN.China.list,DIRECT
@@ -60,5 +65,5 @@
     * 中国大陆 ASN
       * `覆写`链接: [ASN.China.stoverride (手动维护版)](../raw/auto-update/stoverride/ASN.China.stoverride "🍟 Fries: 🌐 ASN China")
       * `覆写`链接: [ASN.China.stoverride (自动更新版)](../raw/auto-update/stoverride/ASN.China.stoverride "🍟 Fries: 🌐 ASN China")
-      * `外部规则`: [ASN.China.yaml (手动维护版)](../raw/main/ruleset/ASN.China.yaml "🍟 Fries: 🌐 ASN China")
+      * `外部规则`链接: [ASN.China.yaml (手动维护版)](../raw/main/ruleset/ASN.China.yaml "🍟 Fries: 🌐 ASN China")
 
