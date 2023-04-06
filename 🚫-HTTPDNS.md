@@ -69,20 +69,20 @@ HTTPDNS是面向多端应用（移动端APP，PC客户端应用）的域名解�
   * Loon:
     * `插件`链接: [HTTPDNS.Block.sgmodule](../raw/main/sgmodule/HTTPDNS.Block.sgmodule "🍟 Fries: 🚫 Block HTTPDNS")
       * ✅兼容：与Surge版相同
-    * `订阅规则`: [HTTPDNS.Block.list](../raw/main/ruleset/HTTPDNS.Block.list "🍟 Fries: 🚫 Block HTTPDNS")
+    * `订阅规则`链接: [HTTPDNS.Block.list](../raw/main/ruleset/HTTPDNS.Block.list "🍟 Fries: 🚫 Block HTTPDNS")
       * ⚠️注意：因格式限制，仅部分HttpDNS在此列表中，无法完全代替`模块`
 
   * Quantumult X:
-    * `引用资源-重写`: 暂无
-    * `引用资源-分流`: [HTTPDNS.Block.list](../raw/main/ruleset/HTTPDNS.Block.list "🍟 Fries: 🚫 Block HTTPDNS")
+    * `引用资源-重写`链接: 暂无
+    * `引用资源-分流`链接: [HTTPDNS.Block.list](../raw/main/ruleset/HTTPDNS.Block.list "🍟 Fries: 🚫 Block HTTPDNS")
       * ⚠️注意：因格式限制，仅部分HttpDNS在此列表中，无法完全代替`模块`
 
   * Surge(Shadowrocket):
     * `模块`链接: [HTTPDNS.Block.sgmodule](../raw/main/sgmodule/HTTPDNS.Block.sgmodule "🍟 Fries: 🚫 Block HTTPDNS")
-    * `外部规则集`: [HTTPDNS.Block.list](../raw/main/ruleset/HTTPDNS.Block.list "🍟 Fries: 🚫 Block HTTPDNS")
+    * `外部规则集`链接: [HTTPDNS.Block.list](../raw/main/ruleset/HTTPDNS.Block.list "🍟 Fries: 🚫 Block HTTPDNS")
       * ⚠️注意：因格式限制，仅部分HttpDNS在此列表中，无法完全代替`模块`
 
   * Stash:
     * `覆写`链接: [HTTPDNS.Block.stoverride](../raw/main/stoverride/HTTPDNS.Block.stoverride "🍟 Fries: 🚫 Block HTTPDNS")
-    * `外部规则`: [HTTPDNS.Block.yaml](../raw/main/ruleset/HTTPDNS.Block.yaml "🍟 Fries: 🚫 Block HTTPDNS")
+    * `外部规则`链接: [HTTPDNS.Block.yaml](../raw/main/ruleset/HTTPDNS.Block.yaml "🍟 Fries: 🚫 Block HTTPDNS")
       * ⚠️注意：因格式限制，仅部分HttpDNS在此列表中，无法完全代替`覆写`
