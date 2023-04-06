@@ -68,10 +68,13 @@ HTTPDNS是面向多端应用（移动端APP，PC客户端应用）的域名解�
   * Loon:
     * `插件`链接: [HTTPDNS.Block.sgmodule](../raw/main/sgmodule/HTTPDNS.Block.sgmodule "🍟 Fries: 🚫 Block HTTPDNS")
       * ✅兼容：与Surge版相同
+
   * Surge(Shadowrocket):
     * `模块`链接: [HTTPDNS.Block.sgmodule](../raw/main/sgmodule/HTTPDNS.Block.sgmodule "🍟 Fries: 🚫 Block HTTPDNS")
+
   * Quantumult X:
     * 暂无
+
   * Stash:
     * `覆写`链接: [HTTPDNS.Block.stoverride](../raw/main/stoverride/HTTPDNS.Block.stoverride "🍟 Fries: 🚫 Block HTTPDNS")
     * `外部规则`: [HTTPDNS.Block.yaml](../raw/main/ruleset/HTTPDNS.Block.yaml "🍟 Fries: 🚫 Block HTTPDNS")
