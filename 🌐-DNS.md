@@ -27,12 +27,12 @@
   * Loon:
     * `DNS over HTTPS`需要 [2.1.13 (331)](https://t.me/LoonNews/535) 及以上版本
     * `host map支持dns server配置为doh服务器`需要 [2.1.13 (331)](https://t.me/LoonNews/535) 及以上版本
-    * [DNS.plugin](../blob/main/plugin/DNS.plugin?raw=true "🌐 DNS for Router and Companys")
+    * `插件`链接: [DNS.plugin](../blob/main/plugin/DNS.plugin?raw=true "🌐 DNS for Router and Companys")
   * Quantumult X:
     * `特定域名使用特定DNS`需要 1.0.29 (671) 及以上版本
     * `DNS over HTTP/3`需要 1.0.30 (703) 及以上版本
-    * Quantumult X 不支持直接引用片段中包含 Host 和 DNS 内容，需要手动复制粘贴此内容至配置文件 [dns] 段落
-    * [DNS.snippet](../blob/main/snippet/DNS.snippet?raw=true "🌐 DNS for Router and Companys")
+    * `引用资源-重写`链接: [DNS.snippet](../blob/main/snippet/DNS.snippet?raw=true "🌐 DNS for Router and Companys")
+      * Quantumult X 不支持直接引用片段中包含 Host 和 DNS 内容，需要手动复制粘贴此内容至配置文件 [dns] 段落
   * Surge:
     * iOS版
       *  `DNS over QUIC`需要 4.20.0 (2311) 及以上版本
@@ -40,7 +40,9 @@
     * macOS版
       * `DNS over QUIC`需要 4.8.0-1764 及以上版本
       * `DNS over HTTP/3`需要 4.8.0-1766 及以上版本
-    * [DNS.sgmodule](../blob/main/sgmodule/DNS.sgmodule?raw=true "🌐 DNS for Router and Companys")
+    * `模块`链接: [DNS.sgmodule](../blob/main/sgmodule/DNS.sgmodule?raw=true "🌐 DNS for Router and Companys")
+  * Stash:
+    * `覆写`链接: 暂无
 
 ## 其他事项
   * DNSPod 目前提供 DoH "专业版" 的服务 (暂时免费)，想了解一下的话可以在 DNSPod DoH 项目 [官网](https://dns.pub/) 体验专业版，并将部分腾讯域名/其他域名设置成你的私有 DoH 进行解析，也可以使用他们提供的 DNS Filter 一类的服务 (Easylist AdGuard 等)。
