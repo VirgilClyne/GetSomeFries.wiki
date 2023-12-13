@@ -4,6 +4,7 @@
 ## 关于 ASN 分流
   * 匹配中国大陆ASN的域名与IP全部直连
     * 代替GeoIP方案，提供更准确的匹配结果
+      * “更准确“指IP所属的AS实体（企业、单位、组织或个人）注册地为🇨🇳中国大陆
     * 中国大陆ASN列表详见:
       * https://bgp.he.net/country/CN
       * https://dnslytics.com/bgp/cn
