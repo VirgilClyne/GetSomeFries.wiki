@@ -26,8 +26,8 @@
           * ```
             https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list, policy=DIRECT, tag="🍟 Fries: 🌐 ASN China", enabled=true
             ```
-      * `订阅规则`链接: [ASN.China.list (自动更新版)](../raw/auto-update/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")
-        * 在配置文件中`[Remote Rule]`段落引用此规则组，并将策略`DIRECT`替换为`你要是用的代理组名称`(一般保持直连`DIRECT`即可)。
+      * ~~`订阅规则`链接: [ASN.China.list (自动更新版)](../raw/auto-update/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")~~
+        * ~~在配置文件中`[Remote Rule]`段落引用此规则组，并将策略`DIRECT`替换为`你要是用的代理组名称`(一般保持直连`DIRECT`即可)。~~
           * ```
             https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/auto-update/ruleset/ASN.China.list, policy=DIRECT, tag="🍟 Fries: 🌐 ASN China", enabled=true
             ```
@@ -65,6 +65,6 @@
   * Stash:
     * 中国大陆 ASN
       * `覆写`链接: [ASN.China.stoverride (手动维护版)](../raw/auto-update/stoverride/ASN.China.stoverride "🍟 Fries: 🌐 ASN China")
-      * `覆写`链接: [ASN.China.stoverride (自动更新版)](../raw/auto-update/stoverride/ASN.China.stoverride "🍟 Fries: 🌐 ASN China")
+      * ~~`覆写`链接: [ASN.China.stoverride (自动更新版)](../raw/auto-update/stoverride/ASN.China.stoverride "🍟 Fries: 🌐 ASN China")~~
       * `外部规则`链接: [ASN.China.yaml (手动维护版)](../raw/main/ruleset/ASN.China.yaml "🍟 Fries: 🌐 ASN China")
 
