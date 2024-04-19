@@ -51,8 +51,8 @@
           * ```
             RULE-SET,https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list,DIRECT
             ```
-      * `外部规则集`链接: [ASN.China.list (自动更新版)](../raw/auto-update/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")
-        * 在配置文件中`[Rule]`段落引用此规则组，代替`GEOIP,CN,DIRECT`，并将策略`DIRECT`替换为`你要是用的代理组名称`(一般保持直连`DIRECT`即可)。
+      * ~~`外部规则集`链接: [ASN.China.list (自动更新版)](../raw/auto-update/ruleset/ASN.China.list "🍟 Fries: 🌐 ASN China")~~
+        * ~~在配置文件中`[Rule]`段落引用此规则组，代替`GEOIP,CN,DIRECT`，并将策略`DIRECT`替换为`你要是用的代理组名称`(一般保持直连`DIRECT`即可)。~~
           * ```
             RULE-SET,https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/auto-update/ruleset/ASN.China.list,DIRECT
             ```
